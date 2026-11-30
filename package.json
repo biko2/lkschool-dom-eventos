@@ -1,0 +1,18 @@
+{
+  "name": "dom-eventos-curso",
+  "version": "1.0.0",
+  "description": "Curso de ejercicios de DOM y eventos de JavaScript",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest",
+    "test:soluciones": "vitest run -c vitest.soluciones.config.js",
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "jsdom": "^24.1.0",
+    "vitest": "^1.6.0"
+  }
+}
